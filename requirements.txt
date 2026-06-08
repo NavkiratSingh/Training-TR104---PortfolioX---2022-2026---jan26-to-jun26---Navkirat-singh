@@ -1,0 +1,7 @@
+streamlit
+pandas
+yfinance
+numpy
+xlsxwriter
+python-dateutil
+openpyxl
